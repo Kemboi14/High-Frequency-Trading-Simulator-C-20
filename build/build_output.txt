@@ -1,0 +1,5 @@
+[ 57%] Built target hft_sim
+[ 71%] Building CXX object CMakeFiles/test_orderbook.dir/tests/test_orderbook.cpp.o
+[ 85%] Building CXX object CMakeFiles/test_orderbook.dir/src/engine/OrderBook.cpp.o
+[100%] Linking CXX executable test_orderbook
+[100%] Built target test_orderbook

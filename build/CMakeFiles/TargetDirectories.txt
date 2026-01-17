@@ -1,0 +1,5 @@
+/home/nick/High-Frequency Trading Simulator – C++20/build/CMakeFiles/hft_sim.dir
+/home/nick/High-Frequency Trading Simulator – C++20/build/CMakeFiles/test_orderbook.dir
+/home/nick/High-Frequency Trading Simulator – C++20/build/CMakeFiles/test.dir
+/home/nick/High-Frequency Trading Simulator – C++20/build/CMakeFiles/edit_cache.dir
+/home/nick/High-Frequency Trading Simulator – C++20/build/CMakeFiles/rebuild_cache.dir

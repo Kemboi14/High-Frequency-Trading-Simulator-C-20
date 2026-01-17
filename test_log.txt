@@ -1,0 +1,10 @@
+Starting OrderBook test...
+Adding sell order 1 at 100 qty 10
+Best ask: 100
+Adding buy order 2 at 100 qty 5
+Checking total quantity at 100
+Total quantity at 100: 5
+Adding buy order 3 at 105 qty 10
+Best ask after matching buy 3: 0
+Best bid after matching buy 3: 105
+Test completed successfully!

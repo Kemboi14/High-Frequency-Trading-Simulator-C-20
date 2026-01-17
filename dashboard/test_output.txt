@@ -1,0 +1,11 @@
+total 84
+drwxr-xr-x. 1 nick nick   178 Jan 17 14:02 .
+drwxr-xr-x. 1 nick nick   294 Jan 17 13:23 ..
+-rw-r--r--. 1 nick nick   372 Jan 16 23:56 index.html
+drwxr-xr-x. 1 nick nick  1336 Jan 17 14:00 node_modules
+-rw-r--r--. 1 nick nick   477 Jan 16 23:56 package.json
+-rw-r--r--. 1 nick nick 72494 Jan 17 14:00 package-lock.json
+drwxr-xr-x. 1 nick nick    24 Jan 17 13:58 public
+drwxr-xr-x. 1 nick nick    48 Jan 17 13:58 src
+-rw-r--r--. 1 nick nick     0 Jan 17 14:02 test_output.txt
+-rw-r--r--. 1 nick nick   165 Jan 16 23:56 vite.config.js

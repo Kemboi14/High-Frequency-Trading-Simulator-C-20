@@ -1,0 +1,17 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/nick/High-Frequency Trading Simulator – C++20/build
+[ 11%] Building CXX object CMakeFiles/hft_sim.dir/src/main.cpp.o
+In file included from /home/nick/High-Frequency Trading Simulator – C++20/src/main.cpp:2:
+/home/nick/High-Frequency Trading Simulator – C++20/src/strategy/MarketMaker.h: In member function ‘virtual void hft::MarketMaker::on_market_event(const hft::MarketEvent&)’:
+/home/nick/High-Frequency Trading Simulator – C++20/src/strategy/MarketMaker.h:10:43: error: unused parameter ‘event’ [-Werror=unused-parameter]
+   10 |   void on_market_event(const MarketEvent &event) override {
+      |                        ~~~~~~~~~~~~~~~~~~~^~~~~
+/home/nick/High-Frequency Trading Simulator – C++20/src/strategy/MarketMaker.h: In member function ‘virtual void hft::MarketMaker::on_trade(const hft::Trade&)’:
+/home/nick/High-Frequency Trading Simulator – C++20/src/strategy/MarketMaker.h:16:30: error: unused parameter ‘trade’ [-Werror=unused-parameter]
+   16 |   void on_trade(const Trade &trade) override {
+      |                 ~~~~~~~~~~~~~^~~~~
+cc1plus: all warnings being treated as errors
+gmake[2]: *** [CMakeFiles/hft_sim.dir/build.make:79: CMakeFiles/hft_sim.dir/src/main.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:90: CMakeFiles/hft_sim.dir/all] Error 2
+gmake: *** [Makefile:101: all] Error 2

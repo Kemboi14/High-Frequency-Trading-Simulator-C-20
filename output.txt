@@ -1,0 +1,8 @@
+HFT Simulator Starting...
+Loaded 6 market events from market_data.csv
+Event: Time=1000, ID=1, Side=BUY, Price=10010, Qty=10
+Event: Time=1100, ID=2, Side=BUY, Price=10005, Qty=20
+Event: Time=1200, ID=3, Side=SELL, Price=10020, Qty=15
+Event: Time=1300, ID=4, Side=SELL, Price=10025, Qty=10
+Event: Time=1400, ID=3, Side=BUY, Price=10020, Qty=10
+Event: Time=1500, ID=2, Side=BUY, Price=10005, Qty=20

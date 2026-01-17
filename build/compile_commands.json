@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/nick/High-Frequency Trading Simulator – C++20/build",
+  "command": "/usr/bin/c++  -I\"/home/nick/High-Frequency Trading Simulator – C++20/src\" -std=c++20 -Wall -Wextra -Wpedantic -Werror -O3 -march=native -o CMakeFiles/hft_sim.dir/src/main.cpp.o -c \"/home/nick/High-Frequency Trading Simulator – C++20/src/main.cpp\"",
+  "file": "/home/nick/High-Frequency Trading Simulator – C++20/src/main.cpp",
+  "output": "CMakeFiles/hft_sim.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/nick/High-Frequency Trading Simulator – C++20/build",
+  "command": "/usr/bin/c++  -I\"/home/nick/High-Frequency Trading Simulator – C++20/src\" -std=c++20 -Wall -Wextra -Wpedantic -Werror -O3 -march=native -o CMakeFiles/hft_sim.dir/src/marketdata/FeedHandler.cpp.o -c \"/home/nick/High-Frequency Trading Simulator – C++20/src/marketdata/FeedHandler.cpp\"",
+  "file": "/home/nick/High-Frequency Trading Simulator – C++20/src/marketdata/FeedHandler.cpp",
+  "output": "CMakeFiles/hft_sim.dir/src/marketdata/FeedHandler.cpp.o"
+},
+{
+  "directory": "/home/nick/High-Frequency Trading Simulator – C++20/build",
+  "command": "/usr/bin/c++  -I\"/home/nick/High-Frequency Trading Simulator – C++20/src\" -std=c++20 -Wall -Wextra -Wpedantic -Werror -O3 -march=native -o CMakeFiles/hft_sim.dir/src/engine/OrderBook.cpp.o -c \"/home/nick/High-Frequency Trading Simulator – C++20/src/engine/OrderBook.cpp\"",
+  "file": "/home/nick/High-Frequency Trading Simulator – C++20/src/engine/OrderBook.cpp",
+  "output": "CMakeFiles/hft_sim.dir/src/engine/OrderBook.cpp.o"
+},
+{
+  "directory": "/home/nick/High-Frequency Trading Simulator – C++20/build",
+  "command": "/usr/bin/c++  -I\"/home/nick/High-Frequency Trading Simulator – C++20/src\" -std=c++20 -Wall -Wextra -Wpedantic -Werror -O3 -march=native -o CMakeFiles/hft_sim.dir/src/engine/MatchingEngine.cpp.o -c \"/home/nick/High-Frequency Trading Simulator – C++20/src/engine/MatchingEngine.cpp\"",
+  "file": "/home/nick/High-Frequency Trading Simulator – C++20/src/engine/MatchingEngine.cpp",
+  "output": "CMakeFiles/hft_sim.dir/src/engine/MatchingEngine.cpp.o"
+},
+{
+  "directory": "/home/nick/High-Frequency Trading Simulator – C++20/build",
+  "command": "/usr/bin/c++  -I\"/home/nick/High-Frequency Trading Simulator – C++20/src\" -std=c++20 -Wall -Wextra -Wpedantic -Werror -O3 -march=native -o CMakeFiles/hft_sim.dir/src/simulator/Exchange.cpp.o -c \"/home/nick/High-Frequency Trading Simulator – C++20/src/simulator/Exchange.cpp\"",
+  "file": "/home/nick/High-Frequency Trading Simulator – C++20/src/simulator/Exchange.cpp",
+  "output": "CMakeFiles/hft_sim.dir/src/simulator/Exchange.cpp.o"
+},
+{
+  "directory": "/home/nick/High-Frequency Trading Simulator – C++20/build",
+  "command": "/usr/bin/c++  -I\"/home/nick/High-Frequency Trading Simulator – C++20/src\" -std=c++20 -Wall -Wextra -Wpedantic -Werror -O3 -march=native -o CMakeFiles/test_orderbook.dir/tests/test_orderbook.cpp.o -c \"/home/nick/High-Frequency Trading Simulator – C++20/tests/test_orderbook.cpp\"",
+  "file": "/home/nick/High-Frequency Trading Simulator – C++20/tests/test_orderbook.cpp",
+  "output": "CMakeFiles/test_orderbook.dir/tests/test_orderbook.cpp.o"
+},
+{
+  "directory": "/home/nick/High-Frequency Trading Simulator – C++20/build",
+  "command": "/usr/bin/c++  -I\"/home/nick/High-Frequency Trading Simulator – C++20/src\" -std=c++20 -Wall -Wextra -Wpedantic -Werror -O3 -march=native -o CMakeFiles/test_orderbook.dir/src/engine/OrderBook.cpp.o -c \"/home/nick/High-Frequency Trading Simulator – C++20/src/engine/OrderBook.cpp\"",
+  "file": "/home/nick/High-Frequency Trading Simulator – C++20/src/engine/OrderBook.cpp",
+  "output": "CMakeFiles/test_orderbook.dir/src/engine/OrderBook.cpp.o"
+}
+]
